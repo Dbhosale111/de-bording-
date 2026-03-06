@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR Deboarding | Clearance – Rhea Healthcare</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <span class="company-name">Rhea Healthcare Pvt. Ltd</span>
+    <span class="due-date-badge">Due date: <span id="dueDate"></span></span>
+  </header>
+
+  <input type="text" id="searchInput" class="search-input" placeholder="Search employee by ID (e.g. 100004)..." />
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3 class="sidebar-title">Inbox</h3>
+      <p class="sidebar-new" id="newCount">New - <span id="pendingCount">10</span></p>
+      <hr />
+      <nav class="nav" aria-label="Main">
+        <button type="button" class="nav-btn" data-section="Clearance">Clearance</button>
+        <button type="button" class="nav-btn" data-section="Archive">Archive</button>
+        <button type="button" class="nav-btn" data-section="Deboard employees">Deboard employees</button>
+      </nav>
+      <hr />
+      <div class="insight-box">
+        <strong>Insight</strong>
+        <p>Task completed: <strong>456</strong></p>
+        <p>On time: <strong>30%</strong></p>
+        <p>Delayed: <strong>70%</strong></p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- Clearance section -->
+      <section id="section-clearance" class="content-section">
+        <p class="section-hint"><strong>Search by Employee ID</strong> – select a profile to view</p>
+        <select id="profileSelect" class="profile-select"></select>
+        <hr class="divider" />
+        <div id="profileDetail"></div>
+      </section>
+
+      <!-- Archive section -->
+      <section id="section-archive" class="content-section hidden">
+        <h2>Cleared – Clearance completed</h2>
+        <p class="caption">Profiles that have completed all clearance tasks.</p>
+        <div id="archiveList"></div>
+      </section>
+
+      <!-- Deboard employees section -->
+      <section id="section-deboard" class="content-section hidden">
+        <h2>Deboard employees</h2>
+        <p class="caption">Employees who have completed clearance. View their profile and task comments.</p>
+        <div id="deboardList"></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    HR Deboarding Portal – HTML/CSS version
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
